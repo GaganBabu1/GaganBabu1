@@ -26,7 +26,9 @@
 | Project | Architecture & Key Features | Tech Stack |
 | :--- | :--- | :--- |
 | **[Intelligent Banking System](https://github.com/GaganBabu1/intelligent-banking-system)** | Full-stack banking platform with JWT authentication, atomic transaction workflows, rule-based anomaly detection, and automated GitHub Actions CI/CD. | `Java 21` · `Spring Boot` · `React` · `MySQL` |
+| **[Ayur Health Hub](https://github.com/GaganBabu1/ayur-health-hub)** | Predictive healthcare platform featuring 53 REST APIs, a weighted MongoDB symptom-mapping engine (58 symptoms across 15 diseases), and a 5-factor health scoring algorithm. | `React` · `Node.js` · `Express` · `MongoDB` |
 | **[AI News Aggregator](https://github.com/GaganBabu1/ai-news-aggregator)** | Automated news curation service powered by a fine-tuned open-source Hugging Face LLM to filter, classify, and summarize technical articles. | `Python` · `FastAPI` · `React` · `Hugging Face` |
+| **[Eco-Friendly Route Recommendation](https://github.com/GaganBabu1/eco-route-recommendation)** | Route optimization app integrating OpenRouteService, Nominatim, and OpenWeather APIs to compute weighted Green Scores (traffic, air quality, EV support) and track CO₂ savings. | `React` · `Node.js` · `Express` · `MongoDB` |
 | **[JournalFlow](https://github.com/GaganBabu1/journalflow)** | Personal journaling web application featuring secure user authentication, full-text search, dashboard insights, and CRUD APIs. | `React` · `JavaScript` · `Node.js` · `MongoDB` |
 | **[Real-Time Messaging App](https://github.com/GaganBabu1/realtime-chat-app)** *(In Progress)* | Two-way text chat engineered for `<500ms` message delivery with WebSocket connection pooling, REST message history, and hashed credentials. | `TypeScript` · `React` · `Node.js` · `WebSockets` · `MySQL` |
 
