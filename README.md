@@ -68,7 +68,6 @@
 
 ## GitHub Activity
 
-## GitHub Activity
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="GaganBabu1 GitHub Stats" width="48%" />
