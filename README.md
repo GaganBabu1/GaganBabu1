@@ -5,7 +5,7 @@
 **Backend & Full-Stack Software Engineer · Java, Spring Boot, Python, React & Docker**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gagan--babu--portfolio.vercel.app-1E293B?style=for-the-badge&logo=vercel&logoColor=white)](https://gagan-babu-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan%20Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagan-babu-0325a2342)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan%20Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gagan-babu-7a982b2b1)
 [![Email](https://img.shields.io/badge/Email-gaganbabu1203%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaganbabu1203@gmail.com)
 
 </div>
@@ -26,10 +26,10 @@
 | Project | Architecture & Key Features | Tech Stack |
 | :--- | :--- | :--- |
 | **[Intelligent Banking System](https://github.com/GaganBabu1/intelligent-banking-system)** | Full-stack banking platform with JWT authentication, atomic transaction workflows, rule-based anomaly detection, and automated GitHub Actions CI/CD. | `Java 21` · `Spring Boot` · `React` · `MySQL` |
+| **[JournalFlow](https://github.com/GaganBabu1/journalflow)** | Personal journaling web application featuring secure user authentication, full-text search, dashboard insights, and CRUD APIs. | `React` · `JavaScript` · `Node.js` · `MongoDB` |
+| **[Eco-Friendly Route Recommendation](https://github.com/GaganBabu1/eco-route-recommendation)** | Route optimization app integrating OpenRouteService, Nominatim, and OpenWeather APIs to compute weighted Green Scores (traffic, air quality, EV support) and track CO₂ savings. | `React` · `Node.js` · `Express` · `MongoDB` |
 | **[Ayur Health Hub](https://github.com/GaganBabu1/ayur-health-hub)** | Predictive healthcare platform featuring 53 REST APIs, a weighted MongoDB symptom-mapping engine (58 symptoms across 15 diseases), and a 5-factor health scoring algorithm. | `React` · `Node.js` · `Express` · `MongoDB` |
 | **[AI News Aggregator](https://github.com/GaganBabu1/ai-news-aggregator)** | Automated news curation service powered by a fine-tuned open-source Hugging Face LLM to filter, classify, and summarize technical articles. | `Python` · `FastAPI` · `React` · `Hugging Face` |
-| **[Eco-Friendly Route Recommendation](https://github.com/GaganBabu1/eco-route-recommendation)** | Route optimization app integrating OpenRouteService, Nominatim, and OpenWeather APIs to compute weighted Green Scores (traffic, air quality, EV support) and track CO₂ savings. | `React` · `Node.js` · `Express` · `MongoDB` |
-| **[JournalFlow](https://github.com/GaganBabu1/journalflow)** | Personal journaling web application featuring secure user authentication, full-text search, dashboard insights, and CRUD APIs. | `React` · `JavaScript` · `Node.js` · `MongoDB` |
 | **[Real-Time Messaging App](https://github.com/GaganBabu1/realtime-chat-app)** *(In Progress)* | Two-way text chat engineered for `<500ms` message delivery with WebSocket connection pooling, REST message history, and hashed credentials. | `TypeScript` · `React` · `Node.js` · `WebSockets` · `MySQL` |
 
 ---
