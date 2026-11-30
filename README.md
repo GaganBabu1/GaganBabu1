@@ -68,14 +68,13 @@
 
 ## GitHub Activity
 
+## GitHub Activity
+
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=1F2328&bg_color=F6F8FA#gh-light-mode-only" alt="GaganBabu1 GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117#gh-dark-mode-only" alt="GaganBabu1 GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GaganBabu1&layout=compact&langs_count=8&hide_border=true&title_color=2563EB&text_color=1F2328&bg_color=F6F8FA#gh-light-mode-only" alt="Top Languages" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GaganBabu1&layout=compact&langs_count=8&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117#gh-dark-mode-only" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="GaganBabu1 GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GaganBabu1&layout=compact&langs_count=8&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" width="48%" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=GaganBabu1&hide_border=true&background=F6F8FA&ring=2563EB&fire=2563EB&currStreakNum=1F2328&currStreakLabel=2563EB&sideNums=1F2328&sideLabels=57606A&dates=57606A#gh-light-mode-only" alt="GitHub Streak" width="96%" />
-  <img src="https://streak-stats.demolab.com/?user=GaganBabu1&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E#gh-dark-mode-only" alt="GitHub Streak" width="96%" />
+  <img src="https://streak-stats.demolab.com/?user=GaganBabu1&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" width="96%" />
 </div>
