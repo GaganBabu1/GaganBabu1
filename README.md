@@ -5,7 +5,7 @@
 **Backend & Full-Stack Software Engineer · Java, Spring Boot, Python, React & Docker**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gagan--babu--portfolio.vercel.app-1E293B?style=for-the-badge&logo=vercel&logoColor=white)](https://gagan-babu-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan%20Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gagan-babu-7a982b2b1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gagan%20Babu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gagan-babu-7a982b2b1)
 [![Email](https://img.shields.io/badge/Email-gaganbabu1203%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaganbabu1203@gmail.com)
 
 </div>
@@ -71,8 +71,8 @@
 ## GitHub Activity
 
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="GaganBabu1 GitHub Stats" width="48%" />
+<!--<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=GaganBabu1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="GaganBabu1 GitHub Stats" width="48%" />-->
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GaganBabu1&layout=compact&langs_count=8&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" width="48%" />
 </div>
 
