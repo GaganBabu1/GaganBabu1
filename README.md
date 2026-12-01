@@ -76,6 +76,6 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GaganBabu1&layout=compact&langs_count=8&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" width="48%" />
 </div>
 
-<div align="center">
+<!--<div align="center">
   <img src="https://streak-stats.demolab.com/?user=GaganBabu1&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" width="96%" />
-</div>
+</div>-->
